@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="498" height="498" alt="SososhaunMaceSmpGIF" src="https://github.com/user-attachments/assets/2479bb8f-c723-46c5-ad44-6ebe6db04b74" />
+  <img width="1321" height="1055" alt="image" src="https://github.com/user-attachments/assets/14328f0a-8edf-49ca-97f6-3089ae8ab288" />
 </div>
 
 <!--
